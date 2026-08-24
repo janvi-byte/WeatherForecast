@@ -1,0 +1,126 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  width: 100%;
+  height: 100%;
+}
+.hero{
+    height: 100%;
+    width: 100%;
+    background: linear-gradient(-15deg,#0B2A5A,aqua,#0B2A5A);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.container{
+    height: 60%;
+    width: 35%;
+    background-color: rgb(255, 255, 255);
+    border-radius: 45px;
+    border: 2px solid #0e4ead;
+    padding: 40px;
+}
+
+.part1 {
+    display: flex;
+    gap: 30px;
+}
+.search input{
+    height: 30px;
+    border-radius: 5px;
+    border: 2px solid rgba(4, 21, 104, 0.715);
+}
+.btn button{
+    height: 29px;
+    width: 70px;
+    border:2px solid rgba(4, 21, 104, 0.715);
+    border-radius: 5px;
+    color: rgb(8, 26, 146);
+}
+.p2{
+    text-align: center;
+}
+
+.desc{
+    text-align: center;
+    color: #0B2A5A;
+}
+
+.desc h2{
+    font-size: 22px;
+    font-weight: 700;
+    margin-top: 5px;
+}
+
+.desc p{
+    font-size: 18px;
+    margin-top: 5px;
+}
+.temp h1{
+    font-size: 60px;
+    font-weight: 900;
+    color: #0B2A5A;
+}
+
+.part2{
+    margin-top: 30px;
+   display: flex;
+   justify-content: center;
+   align-items: center;
+    background-color:#42b9e127;
+    height: 130px;
+}
+.part3{
+    margin-top: 30px;
+    display: flex;
+   justify-content: center;
+   align-items: center;
+   gap: 30px;
+}
+.box1,.box2{
+    height: 40px;
+    width: 140px;
+    background-color: #0B2A5A;
+    border-radius: 4px;
+    color: white;
+    display: flex;
+   justify-content: center;
+   align-items: center;
+}
+.dabba{
+        margin-top: 30px;
+        height: 60px;
+         width: 100%;
+         background-color: #0B2A5A;
+}
+.sec1,
+.sec2{
+    width: 100%;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+
+.sec1 p1,
+.sec1 p2,
+.sec1 p3,
+.sec2 p{
+    width: 33%;
+    text-align: center;
+}
+
+
+.sec2{
+    margin-top: 12px;
+    color: white;
+}
+p1,p2,p3{
+    margin-top: 10px;
+    color: white;
+    font-size: 20px;
+}

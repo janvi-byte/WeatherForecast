@@ -1,0 +1,76 @@
+let input = document.querySelector("input");
+let button = document.querySelector("button");
+
+let temp = document.querySelector(".temp");
+let desc = document.querySelector(".desc");
+
+let high = document.querySelector(".box1 p");
+let low = document.querySelector(".box2 p");
+
+let sec2 = document.querySelector(".sec2");
+
+
+button.addEventListener("click", async () => {
+
+    let city = input.value;
+
+    if(city === ""){
+        alert("Please enter city name");
+        return;
+    }
+
+
+    let apiKey = "32e4ed446641705fce6cb48ad8f2450e";
+
+    let url = `https://api.openweathermap.org/data/2.5/weather?q=${city}&appid=${apiKey}&units=metric`;
+
+
+    try{
+
+        let response = await fetch(url);
+
+        let data = await response.json();
+
+
+        temp.innerHTML = `
+            <h1>${Math.round(data.main.temp)}°C</h1>
+        `;
+
+
+        desc.innerHTML = `
+    <h2>${data.name}, ${data.sys.country}</h2>
+    <p>${data.weather[0].description}</p>
+`;
+
+
+        high.innerText = 
+        `High: ${Math.round(data.main.temp_max)}°C`;
+
+
+        low.innerText = 
+        `Feels: ${Math.round(data.main.temp_min)}°C`;
+
+
+
+       sec2.innerHTML = `
+    <p>${data.main.humidity}%</p>
+    <p>${data.wind.speed} km/h</p>
+    <p>${data.clouds.all}%</p>
+`;
+    }
+    catch(error){
+
+    temp.innerHTML = `
+        <h2>City not found</h2>
+    `;
+
+    desc.innerHTML = "";
+
+    high.innerText = "High:";
+    low.innerText = "Low:";
+
+    sec2.innerHTML = "";
+
+}
+
+});
