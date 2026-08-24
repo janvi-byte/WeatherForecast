@@ -35,9 +35,12 @@ async function getWeather() {
     if (!response.ok) {
       throw new Error(data.message || "Unable to fetch weather data");
     }
+
+    input.value = "";
+
     temp.innerHTML = `
-            <h1>${Math.round(data.main.temp)}°C</h1>
-        `;
+  <h1>${Math.round(data.main.temp)}°C</h1>
+`;
 
     desc.innerHTML = `
             <h2>${data.name}, ${data.sys.country}</h2>
