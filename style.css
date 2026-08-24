@@ -76,9 +76,10 @@ html, body {
     margin-top: 5px;
 }
 
-.desc p{
+.desc p {
     font-size: 18px;
     margin-top: 5px;
+    text-transform: capitalize;
 }
 .temp h1{
     font-size: 60px;
