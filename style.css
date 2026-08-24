@@ -45,6 +45,8 @@ html, body {
 
 .search input:focus {
     border-color: #0B2A5A;
+    box-shadow: 0 0 0 3px rgba(11, 42, 90, 0.12);
+
 }
 
 .btn button {
