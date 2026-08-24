@@ -18,6 +18,11 @@ async function getWeather() {
         alert("Please enter city name");
         return;
     }
+    temp.innerHTML = `
+    <h2>Loading weather...</h2>
+`;
+
+desc.innerHTML = "";
 
     let apiKey = "32e4ed446641705fce6cb48ad8f2450e";
 
