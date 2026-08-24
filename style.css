@@ -141,6 +141,14 @@ html, body {
     width: 33%;
     text-align: center;
 }
+.sec1 p,
+.sec2 p {
+    width: 33%;
+    text-align: center;
+    color: white;
+    font-weight: 500;
+    font-size: 17px;
+}
 
 
 .sec2{
