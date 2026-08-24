@@ -10,6 +10,8 @@ let low = document.querySelector(".box2 p");
 let sec2 = document.querySelector(".sec2");
 
 async function getWeather() {
+    if (button.disabled) return;
+
   let city = input.value.trim();
 
   if (city === "") {
