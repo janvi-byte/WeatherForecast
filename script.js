@@ -66,7 +66,7 @@ async function getWeather() {
     `;
 
     desc.innerHTML = `
-        <p>Please check the city name and try again.</p>
+        <p>Please check the city name or your connection.</p>
     `;
 
     high.innerText = "High:";
