@@ -21,6 +21,8 @@ async function getWeather() {
 `;
 
   desc.innerHTML = "";
+  button.disabled = true;
+  button.innerText = "Loading...";
 
   let apiKey = "32e4ed446641705fce6cb48ad8f2450e";
 
@@ -51,6 +53,8 @@ async function getWeather() {
             <p>${data.wind.speed} km/h</p>
             <p>${data.clouds.all}%</p>
         `;
+    button.disabled = false;
+    button.innerText = "Search";
   } catch (error) {
     temp.innerHTML = `
         <h2>Unable to find weather</h2>
@@ -64,6 +68,8 @@ async function getWeather() {
     low.innerText = "Feels:";
 
     sec2.innerHTML = "";
+    button.disabled = false;
+    button.innerText = "Search";
   }
 }
 
