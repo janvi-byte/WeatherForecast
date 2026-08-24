@@ -167,3 +167,7 @@ p1,p2,p3{
     color: white;
     font-size: 20px;
 }
+.btn button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
