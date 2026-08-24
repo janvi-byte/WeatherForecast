@@ -27,19 +27,38 @@ html, body {
 
 .part1 {
     display: flex;
-    gap: 30px;
+    gap: 15px;
+    justify-content: center;
+    align-items: center;
 }
-.search input{
-    height: 30px;
-    border-radius: 5px;
+
+.search input {
+    height: 40px;
+    width: 220px;
+    padding: 0 12px;
+    border-radius: 8px;
     border: 2px solid rgba(4, 21, 104, 0.715);
+    outline: none;
+    font-size: 15px;
 }
-.btn button{
-    height: 29px;
-    width: 70px;
-    border:2px solid rgba(4, 21, 104, 0.715);
-    border-radius: 5px;
-    color: rgb(8, 26, 146);
+
+.search input:focus {
+    border-color: #0B2A5A;
+}
+
+.btn button {
+    height: 40px;
+    width: 80px;
+    border: 2px solid #0B2A5A;
+    border-radius: 8px;
+    background-color: #0B2A5A;
+    color: white;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+.btn button:hover {
+    opacity: 0.85;
 }
 .p2{
     text-align: center;
